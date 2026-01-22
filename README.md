@@ -1,2 +1,3 @@
 # yashparihar
-Thisis my first Repository
+This is my first Repository
+Auther-yash parihar
